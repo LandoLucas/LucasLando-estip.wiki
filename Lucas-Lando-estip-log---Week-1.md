@@ -27,4 +27,19 @@ Currently, these people are using simple excels to manage their business where t
 They will play the part as clients and the backlog will be worked alonged with them and prioritized by them.
 
 
+### Project architecture
+
+The architecture chosen for this project is the following:
+
+* Java back-end server exposing a REST api via Apache CXF. 
+* HTML5/bootstrap/Angular JS front-end server consuming REST services
+* Persistence via Hibernate Java Framework
+* Dependency injection and invertion of control using Java Spring Framework
+* Project build lifecicle and dependency management with Maven
+
+The back-end server will be built using a layer architecture of:
+Rest services 
+Service layout
+Model
+Persistence
 
