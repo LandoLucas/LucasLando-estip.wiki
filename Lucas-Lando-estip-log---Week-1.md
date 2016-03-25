@@ -43,3 +43,16 @@ Service layer
 Model
 Persistence
 
+
+## Environment set-up and end to end test
+
+As part of this initial phase, the development environment was configured using this setup:
+
+* The java back-end project, using maven and Apache CXF to expose a simple GET and POST service to create and retrieve a 'Product' entity. 
+* The AngularJS front-end project, consuming those services successfully.
+
+* A Git-hub repository: https://github.com/LucasLando/LucasLando-estip 
+* A CI build server, Travis: https://travis-ci.org/LucasLando/LucasLando-estip 
+* An issue tracking system, Git-hub built-in own issue tracking: https://github.com/LucasLando/LucasLando-estip/issues
+
+This last 3 decisions were made seeking an "all-in-one" approach were all the tools were placed in one site instead of having all the resources scattered across multiple websites.
