@@ -1,4 +1,4 @@
-During the project kick-off, comprised in this first week, the most critical decisions were made to create the building blocks of my professional insertion project. Such decisions include choosing the project system, its vision, and architecture, developed below:
+During the project kick-off, comprised in this first week, the most critical decisions to create the building blocks of my professional insertion project have been made. Such decisions include choosing the project system, its vision, and architecture, developed below:
 
 
 ### Project system
@@ -6,10 +6,10 @@ During the project kick-off, comprised in this first week, the most critical dec
 During the class, two project modalities were presented: on-site and tutored.
 
 The on-site alternative offers the student the option to choose a suitable project and develop it on his own with the aid of the course designated teacher, who acts as a project manager providing guidance and collaboration to sort the student's obstacles.
-This alternative, correctly executed, guarantees the project delivery on time and quality.
+This alternative, correctly executed, guarantees the punctuality and desired quality of the project.
 
-The second alternative is tutored, as it has always been up to now. The student must choose a project and tutor who is responsible to couch the project and represent the student. 
-These kind of projects are normally more challenging, interesting and independent, but its pitfall may be lack of discipline to meet a deadline, thus extending in length.
+The second alternative is tutored, as it has always been up to now. The student must choose a project and tutor, who is going to be responsible to coach the project and represent the student. 
+These kinds of projects are normally more challenging, interesting and independent, but their pitfall may be lack of discipline to meet a deadline, thus extending in length.
 
 
 My decision is to develop my project under the 'on-site' system. The reasons to choose such method are mainly avoiding the common pitfalls of the tutored approach, seeking a smoother and more consistent path to be able to finalize it by the end of the semester.
@@ -22,8 +22,8 @@ The software I have chosen to develop is a production and delivery administrator
 Many secondary features can be included, such as information of necessary raw materials (their cost, the consumption per goods, providers and prices), a customer agenda, graphs showing margins, goods sold per date grouped by categories, most sold goods, etc.
 The project backlog will be produced the following week and it will be posted in a future log.
 
-While this project vision aims for a generic system, it will be developed having in mind a real business case of a friend's business who produces and delivers gastronomic goods with an associate. 
-Currently, these people are using simple excels to manage their business, keeping track of raw materials purchases, sells, clients, deliveries and history.
+While this project vision aims for a generic system, it will be developed having in mind a real business case of a friend's business who produces and delivers gastronomic goods with a partner. 
+Currently, these people are using simple Excel sheets to manage their business, keeping track of raw materials purchases, sales, clients, deliveries and history.
 They will play the part as clients and the backlog will be composed and prioritized along with them.
 
 
@@ -55,4 +55,4 @@ As part of this initial phase, the development environment was configured using 
 * A CI build server, Travis: https://travis-ci.org/LucasLando/LucasLando-estip 
 * An issue tracking system, Git-hub built-in own issue tracking: https://github.com/LucasLando/LucasLando-estip/issues
 
-This last 3 decisions were made seeking an "all-in-one" approach were all the tools were placed in one site instead of having all the resources scattered across multiple websites.
+These last 3 decisions were made seeking an "all-in-one" approach where all the tools were placed in one site instead of having all the resources scattered across multiple websites.
