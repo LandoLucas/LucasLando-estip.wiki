@@ -1,0 +1,3 @@
+El principal objetivo para esta semana fue confeccionar el plan de trabajo que describe los lineamientos del desarrollo a realizar. Comprende los objetivos tanto del trabajo como personales, describe la arquitectura diseñada, la metodología de desarrollo a seguir, presenta el caso de uso transversal a la aplicación previamente realizado, y demás recursos como bibliográfica y licencias. 
+
+Durante la revisión del trabajo hecho hasta esta semana, se presento el anteriormente demostrado caso de uso transversal, el cual fue satisfactorio.
