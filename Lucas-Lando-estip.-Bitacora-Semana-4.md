@@ -1,0 +1,11 @@
+La semana previa se hizo una revisión del plan de trabajo. El mismo se considera que esta completo y listo para entregar.
+
+Para esta semana el objetivo es trabajar en la primer user story, que consiste en el manejo de los Ingredientes en el sistema. Se requiere contar con una sección en la aplicación que permita cargar nuevos ingredientes al sistema y eliminarlos. 
+Se decidió utilizar la librería 'smart-tables' de Angular para visualizar datos tabulares en la aplicación. La misma es de fácil utilización, se basa en la definición de tablas estándar de html mas una serie de directivas propias que le dan la funcionalidad deseada.
+La tabla de ingredientes cuenta con sorting en todos sus campos y un filtro de búsqueda global (sobre la vista, sin ir al servidor). 
+Luego se agrego un formulario que permite agregar un Ingrediente nuevo. El formulario se confecciono utilizando las herramientas estándar de Angular. Dicho formulario cuenta con validaciones dinámicas sobre sus campos requeridos, así como también una validación sobre el nombre del ingrediente, que debe ser único. Si el formulario esta en estado invalido, el botón de submit permanece deshabilitado.
+
+Para reutilizar código, facilitar el desarrollo, y aplicar buenas practicas, se creo un servicio en Angular dedicado exclusivamente a enviar pedidos Rest al server. El mismo por el momento expone operaciones Get y Post que los controllers de las vistas utilizan indicando solamente los callbacks a llamar en caso de error y éxito, el path al cual debe ir el pedido, y en el caso de los pedidos Post, el Json con los datos a enviar.
+
+Como conclusión del trabajo en este sprint se puede decir que no se encontraron dificultades importantes a la hora de programar, aquellas que fueron surgiendo se resolvieron investigando o leyendo bibliografia. 
+Para el próximo Sprint el objetivo es la user story de administración de productos. Se pretende desarrollar una vista similar a la de ingredientes, donde el usuario pueda cargar su catalogo de productos.
