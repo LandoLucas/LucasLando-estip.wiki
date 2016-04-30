@@ -1,0 +1,5 @@
+El objetivo de esta semana fue implementar la User Story de Productos, la cual consiste en incorporar al sistema una pagina de administracion de los mismos, donde se pueda crear y eliminar un producto.
+Tecnicamente en un ABM al igual que la administracion de Ingredientes, por lo que su implementacion resulto ser mas sencilla ya que se reutilizo el modulo Rest creado la semana anterior, y tanto el template HTML y la logica del controlador es bastante similar a lo que ya estaba resuelto.
+Tambien se hizo funcional el menu principal, el cual permite navegar entre estas dos paginas, y permitira facilmente la navegacion hacia los otros modulos del sistema a medida que se vayan implementando.
+
+Para la proxima semana, el objetivo es implementar la User Story de administracion de Clientes. Sera bastante similar a las stories anteriores, ya que se trata tambien de manejo de entidades del sistema.
