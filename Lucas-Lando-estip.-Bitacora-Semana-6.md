@@ -1,0 +1,4 @@
+Esta semana se construyo la User story de administración de clientes.
+La aplicación ahora cuenta con una sección con un ABM de clientes, los cuales llevan nombre, apellido, teléfono fijo, teléfono móvil, y dirección. De todos ellos, solo el primero es obligatorio, ya que el cliente de la aplicación no necesita guardar todos los datos para todos sus clientes. La única limitación es que no puede haber clientes con el mismo nombre y apellido, o con el mismo nombre en caso que ambos no cuenten con apellido.
+
+Del punto de vista técnico, las herramientas y lógica utilizada no fueron distintas a las empleadas en stories anteriores.
