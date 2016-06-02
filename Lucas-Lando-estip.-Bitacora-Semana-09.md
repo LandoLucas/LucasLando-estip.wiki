@@ -1,3 +1,4 @@
-FIXME - end by 28/05
-
-Story: Sales history
+En esta iteracion se completo la User Story de historial de ventas.
+Se opto por utilizar la misma pantalla del ABM de ventas como un registro de todas las ventas que fueron finalizadas, asi como tambien aquellas que aun no lo estan.
+Se agregaron las acciones pertinentes en cada venta para poder hacer las transiciones de estado, las cuales son "Pedido" (Una nueva venta), "En preparacion", "Finalizado", "Entregado". Se decidio por permitir que una venta pueda transicionar entre cualquier estado. Es un caso de uso no muy extraño que se decida intercambiar pedidos listos de un cliente a otro por retrasos de los mismos, en cuyo caso un pedido que estaba listo puede volver a en preparacion, o combinaciones similares.
+Para facilitar la navegacion entre las ventas que se acumulan en el tiempo se agrego un filtro de busqueda, y una sub-busqueda para permitir el filtrado del historial de manera doble, combinando busquedas distintas para mayor presicion.
